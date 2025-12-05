@@ -1,16 +1,73 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple weather application built with React. It fetches real time weather data using the OpenWeatherMap API and displays temperature, humidity, wind speed, and basic conditions.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Search weather by city name
+- Real time data from OpenWeatherMap API
+- Temperature in Celsius
+- Shows humidity level
+- Shows wind speed
+- Clean and simple UI
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- OpenWeatherMap API
+- CSS
+
+
+## How to Run
+
+1. Clone this repository
+```bash
+git clone https://github.com/yourusername/weather-app.git
+```
+2. Navigate to the project folder
+```bash
+cd weather-app
+```
+3. Install dependencies
+```bash
+npm install
+```
+4. Start the development server
+```bash
+npm run dev
+```
+
+
+## How to Use
+
+
+- Enter the city name in the search box
+- Click the search icon
+- Weather details will appear below
+
+
+## API Setup
+
+
+This app uses the OpenWeatherMap API.
+
+
+1. Visit https://openweathermap.org
+2. Create an account
+3. Generate an API key
+4. Replace your API key inside the App.jsx file
+
+
+```javascript
+const API_KEY = "your_api_key_here";
+```
+
+
+## Project Structure
+
+
+This project is free to use for learning and practice.

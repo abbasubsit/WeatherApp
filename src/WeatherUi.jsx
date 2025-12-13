@@ -7,8 +7,9 @@ import wind_icon from './assets/wind.png'
 
 
 const WeatherUi = ({ weatherData, setCity }) => {
+  console.log("Weather Dat",weatherData);
   
-  const [cityInput,setCityInput]=useState('');
+  const [cityInput, setCityInput] = useState('');
 
   const handleSearchBtn =(e)=>{
     e.preventDefault();
@@ -17,10 +18,12 @@ const WeatherUi = ({ weatherData, setCity }) => {
        setCityInput("");
   };
 
-  const temp = Math.floor(weatherData?.main?.temp);
+  // const temp = Math.floor(weatherData?.main?.temp);
   const city = weatherData?.name;
   const humidity = weatherData?.main?.humidity;
   const windSpeed = weatherData?.wind?.speed;
+  const Icon = weatherData?.weather?.icon;
+  console.log("Icon :",Icon);
   
   return (
    
@@ -31,8 +34,8 @@ const WeatherUi = ({ weatherData, setCity }) => {
         </div>
       {weatherData && (
         <>
-        <img src={snow_icon} alt="sun" className='image_icon'/>
-      <p className='temp'>{temp}°C</p>
+        <img src={Icon? Icon:snow_icon} alt="sun" className='image_icon'/>
+          <p className='temp'>{Math.floor(weatherData?.main?.temp)}°C</p>
       <p className='city'>{city}</p>
         
         <div className="weather_data">

@@ -2,8 +2,8 @@
 
 A professional, React Weather Application featuring a stunning **Glassmorphism UI**, detailed 5-day forecasts, and geolocation support. Built with modern React practices, custom hooks, and Framer Motion for smooth animations.
 
-![Weather App Preview](https://repository-images.githubusercontent.com/placeholder/weather-app-preview.png)
-*(Note: You can replace this link with a real screenshot of your app)*
+![Weather App Preview]([https://repository-images.githubusercontent.com/placeholder/weather-app-preview.png](https://github.com/abbasubsit/WeatherApp/blob/main/src/assets/image.png))
+
 
 ## 🚀 Features
 

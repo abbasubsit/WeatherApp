@@ -90,7 +90,7 @@ export const useWeather = () => {
     // Let's default to Karachi as per previous code, but cleaner
     useEffect(() => {
        searchCity("Karachi");
-    }, []);
+    },[]);
 
     return { weather, forecast, loading, error, searchCity, getUserLocation };
 };

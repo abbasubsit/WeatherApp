@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import './App.css';
 import { useWeather } from './hooks/useWeather';
 import SearchBar from './components/SearchBar';
